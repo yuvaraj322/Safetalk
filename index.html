@@ -122,11 +122,25 @@
     © 2026 SafeTalk
   </footer>
 
-  <script>
-    function startChat() {
+  function startChat() {
     const name = document.querySelector('input[type="text"]').value;
     const language = document.querySelector('select').value;
 
+    document.body.innerHTML = `
+        <div style="min-height:100vh; padding:30px 20px; background:#f5f3ff; text-align:center; font-family:Arial;">
+            <h1 style="color:#6c4ab6;">SafeTalk 💜</h1>
+            <div style="background:white; padding:25px; border-radius:20px; max-width:500px; margin:30px auto;">
+                <h2>Welcome, ${name || "Friend"}!</h2>
+                <p>Language: ${language}</p>
+                <p>SafeTalk is ready 💜</p>
+                <button onclick="alert('You can safely start your conversation 💜')"
+                    style="padding:15px 25px; border:none; border-radius:10px; background:#6c4ab6; color:white;">
+                    Start SafeTalk
+                </button>
+            </div>
+        </div>
+    `;
+}
     document.body.innerHTML = `
         <div style="min-height:100vh; padding:30px 20px; background:#f5f3ff; text-align:center; font-family:Arial;">
             <h1 style="color:#6c4ab6;">SafeTalk 💜</h1>
